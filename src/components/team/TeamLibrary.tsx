@@ -31,12 +31,12 @@ const LibraryIcon = () => (
 export function TeamLibrary() {
   return (
     <section className="bg-[#FAFAFA] w-full">
-      <div className="px-8 py-8 max-w-[685px]">
-        <h2 className="text-[20px] font-bold leading-8 tracking-[-0.34px] text-black font-[Inter,system-ui,sans-serif] m-0 mb-0">
-          Using your Team Library
+      <div className="px-8 py-8 max-w-[685px] mx-auto">
+        <h2 className="text-[20px] font-bold leading-8 tracking-[-0.34px] text-black font-[Inter,system-ui,sans-serif] m-0 mb-0 text-left">
+          Using your Team Content
         </h2>
 
-        <p className="text-[11px] leading-4 tracking-[0.055px] text-black/80 mt-5 mb-7 font-[Inter,system-ui,sans-serif]">
+        <p className="text-[11px] leading-4 tracking-[0.055px] mt-5 mb-7 font-[Inter,system-ui,sans-serif]" style={{color: 'rgba(208, 2, 27, 1)'}}>
           To use styles and components from Team Libraries, click on
           <LibraryIcon />
           in the Assets panel in any of your files. Toggle on the ones you want to use in your design.
