@@ -2,6 +2,7 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
+import { TeamLibrary } from './components/team/TeamLibrary'
 import './App.css'
 
 function App() {
@@ -113,6 +114,8 @@ function App() {
         </div>
       </section>
 
+      <div className="ticks"></div>
+      <TeamLibrary />
       <div className="ticks"></div>
       <section id="spacer"></section>
     </>
